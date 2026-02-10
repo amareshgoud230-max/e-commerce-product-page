@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="../ecommerce/style.css"> -->
+     <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header class="topbar d-flex justify-content-between align-item-center p-3 bg-info" id="Home">
+      <div class="logo text-danger fs-1">Ecommerce</div>
+      <nav class="nav text-dark fs-4">
+        <a href="#home">Home</a>
+         <a href="#products">products</a>
+          <a href="#about">About</a>
+           <a href="#contact">contact</a>
+      </nav>
+
+      <div class="action text-dark text-center">
+        
+        <button class="btn"><a href="#login" class="btn text-white"><i class="btn text-info p-1 text-white"></i>login</a></button>
+        <button class="btn"><a href="#register" class="btn text-white"><i class="btn text-info"></i>register</a></button>
+        <button class="btn"><a href="#cart" class="btn text-white"><i class="btn text-info"></i>cart(0)</a></button>
+
+      </div>
+    </header>
+    <!-- hero section page -->
+   <section class="hero" id="home">
+    <div class="hero-content text-info">
+      <h1 class="mb-0">WELCOME TO SHOPPING</h1>
+   <br><p class="text-danger ">E-commerce is the buying and selling of goods and services over the internet.It is conducted over computers, tablets, smartphones, and other smart devices.
+ <a href="#" class="hero-btn">Shop Now</a>
+</p><br>
+    </div>
+ </section>
+ <!-- this is a product page -->
+    <section class="page" id="products">
+      <h2 class="section-title display-6 fs-1">Latest products</h2>
+      <div class="straight-line"></div>
+    <!--filter button-->
+      <div class="filter-buttons  text-center">
+        <button class="filter-btn active text-primary" data-category="all">all</button>
+        <button class="filter-btn text-primary" data-category="men">men</button>
+         <button class="filter-btn  text-primary" data-category="women">women</button>
+          <button class="filter-btn  text-primary" data-category="kids">kids</button>
+           <button class="filter-btn  text-primary" data-category="electonics">electonics</button>
+      </div>
+      <div class="container d-flex">
+        <div class="product-grid"></div>
+        <!--mens product-->
+        <div class="product-card">
+          <img src=https://rukminim2.flixcart.com/image/612/612/xif0q/shirt/3/2/7/3xl-16lst-mstrd-vtexx-original-imah8sgztpp232gj.jpeg?q=70>
+          <h3> VeBNoR</h3>
+          <p>this cloth is a very rare and rare fabric cloth</p>
+          <span class="price">$262</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src=https://rukminim2.flixcart.com/image/612/612/xif0q/shirt/x/l/4/xxl-cmb-gloren-original-imah7kqg2amtxnyz.jpeg?q=70>
+          <h3>TRIPPER </h3>
+          <p>this  cloth is a very rare and cheeper fabric cloth</p>
+          <span class="price">$410</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+           <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-t-shirt/4/l/e/xl-ts-3107-black-shopsy-tazo-original-imahfnxuynupmvhh.jpeg?q=70">
+          <h3>KELVIN</h3>
+          <p>this cloth is a very rare and cheeper fabric cloth</p>
+          <span class="price">$289</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/v/e/7/xxl-tnv-gy-mr-blrnplaind164-tripr-original-imahgy2qrabpzhwt.jpeg?q=70">
+          <h3>Levi'S </h3>
+          <p>this cloth is a very rare and cheeper fabric cloth</p>
+          <span class="price">$25000</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        </div>
+        <!--womens product-->
+        <div class="container d-flex">
+        <div class="product-card d-flex">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/sari/v/3/f/free-bridal-red-saree-snh-export-unstitched-resized-2-original-imahbmaaqfcnkhez.jpeg?q=70">
+          <h3> SNH EXPORT</h3>
+          <p>Woven Banarasi Silk Blend Saree (Red)</p>
+          <span class="price">$420</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kurta/d/v/z/s-wk-070-houseofcommon-original-imahdujqfwcam6g4.jpeg?q=70">
+          <h3> Emeros</h3>
+          <p>Women Flared Multicolor Viscose Rayon Trousers</p>
+          <span class="price">$372</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/ethnic-set/k/i/v/l-j0006-set-janasya-original-imahhhnhd2bzvrkj.jpeg?q=70">
+          <h3> rSS1Creation</h3>
+          <p>Pack of 3 Women Printed Pure Cotton Straight Kurta (Grey, Black, Maroon)</p>
+          <span class="price">$25000</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kurta/y/m/i/xxl-triplts1212-ss1creation-resized-2-original-imahf8jdw4cry8je.jpeg?q=70">
+          <h3> SS1Creation</h3>
+          <p>Pack of 3 Women Printed Pure Cotton Straight Kurta (Grey, Black, Maroon)</p>
+          <span class="price">$450</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        </div>
+        <!--kids-->
+        <div class="container d-flex">
+         <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kids-apparel-combo/9/w/h/2-3-years-cld1-jilani-traders-original-imahhynz3azwy9a3.jpeg?q=70">
+          <h3> JILANI TRADERS</h3>
+          <p>Boys Casual Jacket Jeans (BLUE 1)</p>
+          <span class="price">$465</span>
+          <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+          </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kids-ethnic-set/o/y/e/4-5-years-kids73set-shopeelabella-original-imagsuzfxy9qjhrh.jpeg?q=70">
+          <h3> SANGARIA</h3>
+          <p>Girls Festive & Party Kurta and Sharara Set (Yellow Pack of)</p>
+          <span class="price">$799</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/sweatshirt/u/a/g/7-8-years-nuucoswt0934-2-nusyl-original-imah4u34xz9nh92c.jpeg?q=70">
+          <h3>Nusyl</h3>
+          <p> Boys Full Sleeve Graphic Print Sweatshirt</p>
+          <span class="price">$455</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kids-apparel-combo/h/9/j/6-7-years-army-printed-track-pant-t-shirt-set-for-boys-6-dollico-original-imah6syy5sqebp4t.jpeg?q=70">
+          <h3> AD & AV</h3>
+          <p>Boys Printed, Self Design Round Neck Light Blue Sweater</p>
+          <span class="price">$351</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        </div>
+        <!--electronics-->
+        <div class="container d-flex ">
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/240/240/xif0q/mobile/o/d/1/-original-imahggetmzzanrty.jpeg?q=60">
+          <h3> APPLE</h3>
+          <p>Apple iPhone 16 (White, 128 GB)</p>
+          <span class="price">$74999</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/p/e/2/-original-imahfjsfgu7vjkvw.jpeg?q=70">
+          <h3> Google Pixel 10</h3>
+          <p>Google Pixel 10 (Frost, 256 GB) (12 GB RAM)</p>
+          <span class="price">$64900</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/a/a/x/-original-imahfkvfhcddfzvh.jpeg?q=70">
+          <h3> VIVO T4</h3>
+          <p>vivo T4 Lite 5G Charger in the Box (Prism Blue, 128 GB) (6 GB RAM)</p>
+          <span class="price">$15900</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        <div class="product-card">
+          <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/f/0/-original-imahbgqyz5sqhwq9.jpeg?q=70">
+          <h3> VIVI X200T</h3>
+          <p>vivo X200T (Seaside Lilac, 256 GB) (12 GB RAM)</p>
+          <span class="price">$59999</span>
+         <div class="btn-group">
+          <button class="btn-cart">Add to cart</button>
+          <button class="btn-primary">view details</button>
+         </div>
+        </div>
+        </div>
+        <!--copy same card again-->
+           <div class="box-1 text-center p-5"><h5>Made by @AchiversIT</h5></div>
+           <!--<section class=about>-->
+        <div class="pageb" id="about">
+          <div class="aboutus text-center text-primary m-5"><h1 class="mt-2">About US</h1></div>
+          <div class="smallline"></div>
+          <div class="parag"><p>E-commerce refers to buying and selling goods and services over the internet.
+It allows customers to shop anytime, anywhere using websites or mobile apps.
+Businesses can reach a global audience without needing physical stores.
+Online payments, digital marketing, and logistics support e-commerce operations.
+Popular examples include Amazon, Flipkart, and Shopify-based stores.
+E-commerce saves time, offers more choices, and often provides better prices.
+</p>
+</div>
+        </div> 
+        <!-- </section> -->
+        <section class="ourproducts" id="products">
+          <h1 class="text-center text-primary m-5">Our products</h1>
+          <div class="product-container">
+      <div class="card ">
+        <img src="https://orionmallgorakhpur.com/wp-content/uploads/2023/07/5-15.jpg" alt="">
+        <h3>Men's Clothing</h3>
+      </div>
+      <div class="card">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/00/43/b3/caption.jpg?w=1200&h=-1&s=1" alt="">
+        <h3>Women's Clothing</h3>
+      </div>
+      <div class="card">
+        <img src="https://c8.alamy.com/comp/FAJBF4/gold-jewelry-shop-in-little-india-of-kuala-lumpur-malaysia-FAJBF4.jpg" alt="">
+        <h3>Jewelery</h3>
+      </div>
+      <div class="card">
+        <img src="https://thumbs.dreamstime.com/b/saint-petersburg-russia-circa-may-goods-display-sony-store-galeria-shopping-center-electronics-store-134641471.jpg" alt="">
+        <h3>Electronics</h3>
+      </div>
+    </div>
+   </div>
+    </section>
+          <!-- <div class="product-container"> -->
+             <div class="contact text-center">
+              <div class="pagec" id="contact">
+              <div class="form-section">
+                <h1>contact details</h1>
+                <form>
+                  <div class="form-section">
+                    <input type="Name" placeholder="enter ur Name">
+                  </div>
+                  <div class="form-section">
+                    <input type="number" placeholder="mobile number">
+                  </div>
+                </form>
+              </div>
+            </div>
+             </div>
+            
+          </div>
+        <!-- </section>      -->
+         <section class="pagec" id="contact">
+          <div class="contact text-center text-primary m-5"><h1>Contact Us</h1>
+          </div>
+          <div class="smalllinea"></div>
+          <div class="nem">
+            <h6>Name</h6>
+            <input type="text" placeholder="Enter ur Name">
+            <h6>Email</h6>
+            <textarea placeholder="enter ur email"></textarea>
+            <div>
+            <button class="btn-contact">Send</button></div>
+          </div>
+         </section>
+    <!-- </section> -->
+     <!-- login page -->
+        <section class="paper text-center" id="login">
+          <div class="lined"></div>
+          <div class="loginpage text-center text-primary m=5"><h2>login</h2></div>
+           <div class="enter"></div>
+          <h6>Email address</h6>
+          <input type="text" placeholder="name@gmail.com">
+          <h6>password</h6>
+          <input type="password" placeholder="Enter ur password">
+          <div>
+            <p class="text">new here? <a href="#">Register</a></p>
+            <div>
+              <button class="btn-login fw-bold py-2 px-2">Login</button>
+            </div>
+          </div>
+        </div>
+        </section>
+        <!-- section -->
+         <!-- registration page -->
+          <section class="pagey text-center" id="Register">
+      <div class="registerpage text-center text-primary m-5"><h2>Register</h2></div>
+      <div class="lineda"></div>
+      <div class="enterd">
+        <h6>Full Name</h6>
+        <input type="text" placeholder="Enter your name">
+        <h6>Email address</h6>
+        <input type="text" placeholder="Enter your email">
+        <h6>Password</h6>
+        <input type="password" placeholder="Enter your password">
+        <div>
+          <p>Already have an account? <a href="#">Login</a></p>
+        <button class="btn-register bg-primary fw-bold">Register</button>
+        </div>
+      </div>
+       </section>
+          <!-- cart page -->
+      <div class="pagef" id="cart">
+      <h2 class="title text-center text-primary m-5">Cart</h2>
+      <div class="linef"></div>
+
+<div class="cart-container">
+
+  <!-- LEFT : ITEM LIST -->
+  <div class="item-list">
+    <h3>Item List</h3>
+
+    <div class="cart-item">
+      <img src="https://orionmallgorakhpur.com/wp-content/uploads/2023/07/5-15.jpg" alt="product">
+      <div class="item-details">
+        <h4>Fjallraven Backpack</h4>
+        <p>Fits 15 Laptops</p>
+        <span>1 × $109.95</span>
+      </div>
+
+      <div class="qty">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+    </div>
+
+    <div class="cart-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTndMcJW71HLgi9ntgoterJiJJjLxbtOVVpyA&s" alt="product">
+      <div class="item-details">
+        <h4>wireless Headphones</h4>
+        <span>1 × $22.30</span>
+      </div>
+
+      <div class="qty">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+    </div>
+    <div class="cart-item">
+      <img src="https://inspireonline.in/cdn/shop/files/iPhone_15_Pink_PDP_Image_Position-1__en-IN.jpg?v=1694605206" alt="product">
+      <div class="item-details">
+        <h4>iPhone 15</h4>
+        <span>1 × $799.99</span>
+      </div>
+
+      <div class="qty">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+    </div>
+    <div class="cart-item">
+      <img src="https://gogizmo.in/wp-content/uploads/2024/10/Apple-iPhone-16-Pro-Desert-Titanium2-600x525.png" alt="product">
+      <div class="item-details">
+        <h4>iPhone 16 Pro</h4>
+        <span>1 × $1099.99</span>
+      </div>
+
+      <div class="qty">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+    </div>
+    <div class="cart-item">
+      <img src="https://blogapi.perrian.com/wp-content/uploads/2022/03/5-Must-Have-Diamond-Jewellery-Pieces-You-Cant-Ignore.jpg" alt="product">
+      <div class="item-details">
+        <h4>Diamond Bracelate</h4>
+        <span>1 × $22.30</span>
+      </div>
+
+      <div class="qty">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+    </div>
+    <div class="cart-item">
+      <img src="https://img.tatacliq.com/images/i16//437Wx649H/MP000000003322870_437Wx649H_202403191557091.jpeg" alt="product">
+      <div class="item-details">
+        <h4>Men's Watches</h4>
+        <span>1 × $22.30</span>
+      </div>
+
+      <div class="qty">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT : ORDER SUMMARY -->
+  <div class="summary">
+    <h3>Order Summary</h3>
+
+    <div class="row">
+      <span>Products (2)</span>
+      <span>$132</span>
+    </div>
+
+    <div class="row">
+      <span>Shipping</span>
+      <span>$30</span>
+    </div>
+
+    <hr>
+
+    <div class="row total">
+      <span>Total amount</span>
+      <span>$162</span>
+    </div>
+
+    <button class="checkout-btn">Go to checkout</button>
+  </div>
+
+</div>
+</div>
+
+</body>
+</html> 
